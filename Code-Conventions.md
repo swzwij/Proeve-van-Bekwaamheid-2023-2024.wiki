@@ -60,8 +60,6 @@ public class ExampleScript : MonoBehaviour
 
 The Function name is written in UpperCamelCase.
 ```cs
-/// <param name="parameter">Parameter value to pass.</param>
-/// <returns>What the function return.</returns>
 public string ExampleFunction(string parameter) 
 {
     string newString = $"test {paramter}";
