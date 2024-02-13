@@ -59,17 +59,26 @@ public class ExampleScript : MonoBehaviour
 ### **Functions**
 
 The Function name is written in UpperCamelCase.
+Public functions need to have a summary.
 ```cs
-public string ExampleFunction(string parameter) 
+private string ExampleFunction(string parameter) 
 {
     string newString = $"test {paramter}";
     return newString;    
+}
+
+/// <summary>
+/// A summary explaining the function of the function.
+/// </summary>
+public void SecondExampleFunction
+{
+
 }
 ```
 
 When there is only 1 line inside of an function you can use a lambda expresion.
 ```cs
-public void ExampleFunction() => SecondExampleFunction();
+private void ExampleFunction() => SecondExampleFunction();
 ```
 
 ------
