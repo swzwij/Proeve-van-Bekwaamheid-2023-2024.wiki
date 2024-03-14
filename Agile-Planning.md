@@ -1,0 +1,1 @@
+Sprint planning on Notion : https://chartreuse-breath-8d3.notion.site/f907fd6c4e32422f8adb2a30a1c63711?v=b2cbab90e50443f1abc4648d3662dbb4
