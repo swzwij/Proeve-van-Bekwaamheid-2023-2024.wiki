@@ -1,1 +1,1 @@
-Code conventions on Notion : https://chartreuse-breath-8d3.notion.site/Code-conventions-b12dd6b608004c499ff52fa22f7bc3aa
+Code conventions op Notion : https://chartreuse-breath-8d3.notion.site/Code-conventions-b12dd6b608004c499ff52fa22f7bc3aa
