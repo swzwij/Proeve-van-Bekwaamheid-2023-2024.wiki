@@ -1,0 +1,1 @@
+Git conventies op Notion : https://chartreuse-breath-8d3.notion.site/Pipeline-ed20a54ad0e441749ac6c97de06540a6#19cb541876aa4347aaddb3c00e16bbe3
