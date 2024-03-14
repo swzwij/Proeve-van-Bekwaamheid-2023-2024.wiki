@@ -1,0 +1,1 @@
+Pipeline op Notion : https://chartreuse-breath-8d3.notion.site/Pipeline-ed20a54ad0e441749ac6c97de06540a6
