@@ -1,1 +1,1 @@
-Welcome to the Proeve-van-Bekwaamheid-2023-2024 wiki!
+Full documentation on Notion : https://chartreuse-breath-8d3.notion.site/Home-Gravitreasure-515d4c108fdc4586bbd75958b2160a86
