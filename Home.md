@@ -1,1 +1,1 @@
-Full documentation on Notion : https://chartreuse-breath-8d3.notion.site/Home-Gravitreasure-515d4c108fdc4586bbd75958b2160a86
+Volledige documentatie op Notion : https://chartreuse-breath-8d3.notion.site/Home-Gravitreasure-515d4c108fdc4586bbd75958b2160a86
