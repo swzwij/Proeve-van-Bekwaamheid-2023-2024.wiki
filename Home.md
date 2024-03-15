@@ -7,7 +7,6 @@ Welcome to the **Gravitreasure** project documentation. Here you'll find all the
 
 ### 📈 Agile Planning
 - [**Sprint Board**](https://chartreuse-breath-8d3.notion.site/f907fd6c4e32422f8adb2a30a1c63711?v=b2cbab90e50443f1abc4648d3662dbb4) 📘 - Dive into our agile methodologies and frameworks.
-- [**Sprint Planning**](https://chartreuse-breath-8d3.notion.site/7fac2794e52544f29649831e3972ce6c?v=2f07c277285a4e73b23a377a493f03c0&p=ed7eb6eeb6434d36968098194a8640b3&pm=s) 🏃‍♂️ - Strategies for effective sprint planning sessions.
 
 ### 💻 Development Guidelines
 - [**Code Conventions**](https://chartreuse-breath-8d3.notion.site/Code-conventions-b12dd6b608004c499ff52fa22f7bc3aa) 👨‍💻 - Our coding standards and practices.
