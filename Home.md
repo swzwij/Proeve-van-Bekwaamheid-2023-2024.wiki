@@ -11,7 +11,7 @@ Welcome to the **Gravitreasure** project documentation. Here you'll find all the
 
 ### 💻 Development Guidelines
 - [**Code Conventions**](https://chartreuse-breath-8d3.notion.site/Code-conventions-b12dd6b608004c499ff52fa22f7bc3aa) 👨‍💻 - Our coding standards and practices.
-- [**Functional / Technical Design**](https://chartreuse-breath-8d3.notion.site/4848ef76b7754107bbf037caf285e8c9?v=422879673fd14c53b3876520e496f6be) 📐 - Guidelines for designing robust and scalable systems.
+- [**Functional / Technical Design**](https://chartreuse-breath-8d3.notion.site/4848ef76b7754107bbf037caf285e8c9?v=422879673fd14c53b3876520e496f6be) 📐 - Our portfolio of features and their respective functional / technical designs.
 - [**Gitflow**](https://chartreuse-breath-8d3.notion.site/Pipeline-ed20a54ad0e441749ac6c97de06540a6#19cb541876aa4347aaddb3c00e16bbe3) 🌲 - Our Git branching model and workflow conventions.
 
 ### 🛠️ CI/CD & Deployment
